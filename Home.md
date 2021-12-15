@@ -18,3 +18,24 @@
 ![](https://github.com/RithinPaul-Stack/SalonMgmtSystem/blob/main/Screens/Screenshot%20(358).png)
 
 ![](https://github.com/RithinPaul-Stack/SalonMgmtSystem/blob/main/Screens/Screenshot%20(361).png)
+
+## Angular code:
+
+![](https://github.com/RithinPaul-Stack/SalonMgmtSystem/blob/main/Screens/Screenshot%20(362).png)
+
+![](https://github.com/RithinPaul-Stack/SalonMgmtSystem/blob/main/Screens/Screenshot%20(363).png)
+
+![](https://github.com/RithinPaul-Stack/SalonMgmtSystem/blob/main/Screens/Screenshot%20(364).png)
+
+![](https://github.com/RithinPaul-Stack/SalonMgmtSystem/blob/main/Screens/Screenshot%20(365).png)
+
+![](https://github.com/RithinPaul-Stack/SalonMgmtSystem/blob/main/Screens/Screenshot%20(366).png)
+
+![](https://github.com/RithinPaul-Stack/SalonMgmtSystem/blob/main/Screens/Screenshot%20(367).png)
+
+![](https://github.com/RithinPaul-Stack/SalonMgmtSystem/blob/main/Screens/Screenshot%20(368).png)
+
+![](https://github.com/RithinPaul-Stack/SalonMgmtSystem/blob/main/Screens/Screenshot%20(369).png)
+
+![](https://github.com/RithinPaul-Stack/SalonMgmtSystem/blob/main/Screens/Screenshot%20(370).png)
+
