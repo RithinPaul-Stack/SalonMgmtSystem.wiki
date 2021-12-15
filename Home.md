@@ -57,3 +57,11 @@
 
 ![](https://github.com/RithinPaul-Stack/SalonMgmtSystem/blob/main/Screens/Screenshot%20(378).png)
 
+![](https://github.com/RithinPaul-Stack/SalonMgmtSystem/blob/main/Screens/Screenshot%20(380).png)
+
+![](https://github.com/RithinPaul-Stack/SalonMgmtSystem/blob/main/Screens/Screenshot%20(381).png)
+
+![](https://github.com/RithinPaul-Stack/SalonMgmtSystem/blob/main/Screens/Screenshot%20(382).png)
+
+![](https://github.com/RithinPaul-Stack/SalonMgmtSystem/blob/main/Screens/Screenshot%20(383).png)
+
