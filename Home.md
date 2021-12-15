@@ -41,10 +41,6 @@
 
 # Backend Code
 
-![](https://github.com/RithinPaul-Stack/SalonMgmtSystem/blob/main/Screens/Screenshot%20(371).png)
-
-![](https://github.com/RithinPaul-Stack/SalonMgmtSystem/blob/main/Screens/Screenshot%20(372).png)
-
 ![](https://github.com/RithinPaul-Stack/SalonMgmtSystem/blob/main/Screens/Screenshot%20(373).png)
 
 ![](https://github.com/RithinPaul-Stack/SalonMgmtSystem/blob/main/Screens/Screenshot%20(374).png)
