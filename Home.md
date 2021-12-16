@@ -15,9 +15,19 @@
 
 # Cutomer Screens
 
-![](https://github.com/RithinPaul-Stack/SalonMgmtSystem/blob/main/Screens/Screenshot%20(358).png)
+![](https://github.com/RithinPaul-Stack/SalonMgmtSystem/blob/main/Screens/Screenshot%20(384).png)
 
-![](https://github.com/RithinPaul-Stack/SalonMgmtSystem/blob/main/Screens/Screenshot%20(361).png)
+![](https://github.com/RithinPaul-Stack/SalonMgmtSystem/blob/main/Screens/Screenshot%20(385).png)
+
+# Owner Screens
+
+![](https://github.com/RithinPaul-Stack/SalonMgmtSystem/blob/main/Screens/Screenshot%20(386).png)
+
+![](https://github.com/RithinPaul-Stack/SalonMgmtSystem/blob/main/Screens/Screenshot%20(387).png)
+
+![](https://github.com/RithinPaul-Stack/SalonMgmtSystem/blob/main/Screens/Screenshot%20(388).png)
+
+![](https://github.com/RithinPaul-Stack/SalonMgmtSystem/blob/main/Screens/Screenshot%20(389).png)
 
 ## Angular code:
 
